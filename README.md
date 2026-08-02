@@ -10,28 +10,28 @@ A simple Java console application that allows users to:
 ## Screenshots
 
 ## Main Menu
-![Main Menu](screenshots/menu.jfif)
+![Main Menu](screenshot-menu.jfif)
 
 ## Add Student
-![Add Student](screenshots/add-student.jfif)
+![Add Student](screenshot-add.jfif)
 
 ## View Student (Success)
-![View Student Success](screenshots/view-success.jfif)
+![View Student Success](screenshotview-true.jfif)
 
 ## View Student (Not Found)
-![View Student Not Found](screenshots/view-false.jfif)
+![View Student Not Found](screenshot-view-false.jfif)
 
 ## Update Student (Success)
-![Update Success](screenshots/update-success.jfif)
+![Update Success](screenshot-update-true.jfif)
 
 ## Update Student (Not Found)
-![Update Not Found](screenshots/update-false.jfif)
+![Update Not Found](screenshot-update-false.jfif)
 
 ## Delete Student (Success)
-![Delete Success](screenshots/delete-success.jfif)
+![Delete Success](screenshot-delete-true.jfif)
 
 ## Delete Student (Not Found)
-![Delete Not Found](screenshots/delete-false.jfif)
+![Delete Not Found](screenshot-delete-false.jfif)
 
 ## Technologies Used
 - Java
