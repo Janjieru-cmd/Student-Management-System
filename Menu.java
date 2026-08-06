@@ -131,18 +131,18 @@ public class Menu {
                             if(dchoice == 1){
                                 management.deleteStudent(did);
                             }
-                        }
-                        break;
-                        switch (dchoice){
-                            case 1:
-                                management.deleteStudent(did);
-                                System.out.println();
-                                break;
-                            case 2:
-                                break;
-                            default:
-                                System.out.println("Invalid!");
-                                break;
+                
+                            switch (dchoice){
+                                case 1:
+                                    management.deleteStudent(did);
+                                    System.out.println();
+                                    break;
+                                case 2:
+                                    break;
+                                default:
+                                    System.out.println("Invalid!");
+                                    break;
+                            }
                         }
                         break;
                     case 5:
