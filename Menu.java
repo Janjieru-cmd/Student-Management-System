@@ -118,7 +118,7 @@ public class Menu {
                         System.out.print("Student ID no.: ");
                         String did = input.nextLine();
                         
-                        if (management.displayStudent(did))
+                        if (management.displayStudent(did)){
                             System.out.println();
                             System.out.println("1. Delete");
                             System.out.println("2. Cancel");
@@ -131,7 +131,8 @@ public class Menu {
                             if(dchoice == 1){
                                 management.deleteStudent(did);
                             }
-
+                        }
+                        break;
                         switch (dchoice){
                             case 1:
                                 management.deleteStudent(did);
