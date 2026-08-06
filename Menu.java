@@ -128,9 +128,6 @@ public class Menu {
                             int dchoice = input.nextInt();
                             input.nextLine();
 
-                            if(dchoice == 1){
-                                management.deleteStudent(did);
-                            }
                 
                             switch (dchoice){
                                 case 1:
